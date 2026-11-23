@@ -12,3 +12,8 @@
 2. שם הקובץ: `WELCOME_YYYY-MM-DD_format_topic`
 3. קישור העותק נרשם ב-`content/WELCOME/06_DRAFTS/`
 4. פונטים, צבעים, לוגו ומרווחים — כפי שהם ב-Brand Kit. שינוי דורש אישור מפורש.
+
+## ארכיון — עיצובים שנוצרו
+| תאריך | Design ID | תיאור | קישור |
+|---|---|---|---|
+| 2026-11-23 | `DAHbt5wlyYw` | מצגת לוח תוכן דצמבר 2026 (Brand Kit `kAHAev_d9kc`) | https://canva.link/jej8hbr7s4lk2ps |
